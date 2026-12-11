@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>  
+<body>
+    <!-- sampel paragraf -->
+     <div>
+        
+     </div>
+
+     <script>
+        //js
+        document.getElementById ("test").style.backgroundColor = "red";
+
+        var paragraf = document.createElement ("p");
+        paragraf.innerHTML="ini paragraf dibuat dengan javaScript";
+        document.getElementById("test").after(paragraf);
+
+        //jq
+        $("#test1").css ("background-color", "red");
+
+        $("#test1").after("<p>ini paragraf ditulis dengan jquery</p>");
+     </script>
+    
+</body>
+</html>

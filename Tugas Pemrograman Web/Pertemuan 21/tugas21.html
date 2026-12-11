@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praktikum jQuery Logic</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Praktikum jQuery Logic</h1>
+        <p>Belajar IF ELSE dan EACH menggunakan jQuery</p>
+
+        <div class="card">
+            <h2>1. Cek Kelulusan Mahasiswa</h2>
+            <input type="number" id="nilai" placeholder="Masukkan nilai 0-100">
+            <button id="cekNilai">Cek Nilai</button>
+            <p id="hasil"></p>
+        </div>
+
+        <div class="card">
+            <h2>2. Perulangan EACH</h2>
+            <ul id="matkul">
+                <li>Pemrograman Web</li>
+                <li>Basis Data</li>
+                <li>Sistem Informasi</li>
+                <li>Analisis Sistem</li>
+            </ul>
+            <button id="ubahWarna">Ubah Semua Warna</button>
+        </div>
+
+        <div class="card">
+            <h2>3. Cek Stok Barang</h2>
+            <ul id="barang">
+                <li data-stok="10">Laptop (Stok: 10)</li>
+                <li data-stok="0">Mouse (Stok: 0)</li>
+                <li data-stok="3">Keyboard (Stok: 3)</li>
+                <li data-stok="7">Monitor (Stok: 7)</li>
+            </ul>
+            <button id="cekStok">Cek Status Stok</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
