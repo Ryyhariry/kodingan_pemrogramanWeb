@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookspace</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script defer src="app.js"></script>
+</head>
+<body>
+    <div>
+        <div class="navbar">
+            <a href="index.html" class="logo">Bookspace</a>
+        <nav>
+                <a href="index.html">Beranda</a>
+                <a href="buku.html">Daftar Buku</a>
+                <a href="pembelian.html">Keranjang (<span class="jumlahKeranjang">0</span>)</a>
+        </nav>
+        </div>
+    </header>
+
+    <main class="container-section">
+        <section class="panel">
+            <p class="label">CHECKOUT</p>
+            <h1>Keranjang Pembelian</h1>
+
+            <div id="isiKeranjang">
+
+            </div>
+        </section>
+        <aside class="panel">
+            <h2>Ringkasan Pembayaran</h2>
+            <label for="namaPembeli">Nama Pembeli:</label>
+            <input type="text" id="namaPembeli" placeholder="Masukan Nama Pembeli">
+
+            <div class="summary">
+                <p>
+                    Total transaksi : <strong id="totalTransaksi">Rp. 0</strong>
+                </p>
+                <p>
+                    Diskon : <strong id="nilaiDiskon">Rp. 0</strong>
+                </p>
+                <h3>
+                    Total Pembayaran : <span id="totalBayar">Rp. 0</span>
+                </h3>
+            </div>
+            <button id="prosesPesanan" class="btn full">Proses Pesanan</button>
+
+            <button id="kosongkanKeranjang" class="btn btn-secondary full">Kosongkan Keranjang</button>
+
+            <p id="pesananPembelian" ></p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Bookspace. All rights reserved.</p>
+    </footer>
+</body>
+</html>
